@@ -1,0 +1,15 @@
+D:\Projects\CarApp\CarApp.Application\obj\Debug\net8.0\CarApp.Application.csproj.AssemblyReference.cache
+D:\Projects\CarApp\CarApp.Application\obj\Debug\net8.0\CarApp.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\CarApp\CarApp.Application\obj\Debug\net8.0\CarApp.Application.AssemblyInfoInputs.cache
+D:\Projects\CarApp\CarApp.Application\obj\Debug\net8.0\CarApp.Application.AssemblyInfo.cs
+D:\Projects\CarApp\CarApp.Application\obj\Debug\net8.0\CarApp.Application.csproj.CoreCompileInputs.cache
+D:\Projects\CarApp\CarApp.Application\bin\Debug\net8.0\CarApp.Application.deps.json
+D:\Projects\CarApp\CarApp.Application\bin\Debug\net8.0\CarApp.Application.dll
+D:\Projects\CarApp\CarApp.Application\bin\Debug\net8.0\CarApp.Application.pdb
+D:\Projects\CarApp\CarApp.Application\bin\Debug\net8.0\CarApp.Domain.dll
+D:\Projects\CarApp\CarApp.Application\bin\Debug\net8.0\CarApp.Domain.pdb
+D:\Projects\CarApp\CarApp.Application\obj\Debug\net8.0\CarApp.A.E363702A.Up2Date
+D:\Projects\CarApp\CarApp.Application\obj\Debug\net8.0\CarApp.Application.dll
+D:\Projects\CarApp\CarApp.Application\obj\Debug\net8.0\refint\CarApp.Application.dll
+D:\Projects\CarApp\CarApp.Application\obj\Debug\net8.0\CarApp.Application.pdb
+D:\Projects\CarApp\CarApp.Application\obj\Debug\net8.0\ref\CarApp.Application.dll

@@ -1,0 +1,11 @@
+D:\Projects\CarApp\CarApp.Domain\bin\Debug\net8.0\CarApp.Domain.deps.json
+D:\Projects\CarApp\CarApp.Domain\bin\Debug\net8.0\CarApp.Domain.dll
+D:\Projects\CarApp\CarApp.Domain\bin\Debug\net8.0\CarApp.Domain.pdb
+D:\Projects\CarApp\CarApp.Domain\obj\Debug\net8.0\CarApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\CarApp\CarApp.Domain\obj\Debug\net8.0\CarApp.Domain.AssemblyInfoInputs.cache
+D:\Projects\CarApp\CarApp.Domain\obj\Debug\net8.0\CarApp.Domain.AssemblyInfo.cs
+D:\Projects\CarApp\CarApp.Domain\obj\Debug\net8.0\CarApp.Domain.csproj.CoreCompileInputs.cache
+D:\Projects\CarApp\CarApp.Domain\obj\Debug\net8.0\CarApp.Domain.dll
+D:\Projects\CarApp\CarApp.Domain\obj\Debug\net8.0\refint\CarApp.Domain.dll
+D:\Projects\CarApp\CarApp.Domain\obj\Debug\net8.0\CarApp.Domain.pdb
+D:\Projects\CarApp\CarApp.Domain\obj\Debug\net8.0\ref\CarApp.Domain.dll

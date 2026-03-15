@@ -1,0 +1,17 @@
+D:\Projects\CarApp\CarApp.Infrastructure\obj\Debug\net8.0\CarApp.Infrastructure.csproj.AssemblyReference.cache
+D:\Projects\CarApp\CarApp.Infrastructure\obj\Debug\net8.0\CarApp.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\CarApp\CarApp.Infrastructure\obj\Debug\net8.0\CarApp.Infrastructure.AssemblyInfoInputs.cache
+D:\Projects\CarApp\CarApp.Infrastructure\obj\Debug\net8.0\CarApp.Infrastructure.AssemblyInfo.cs
+D:\Projects\CarApp\CarApp.Infrastructure\obj\Debug\net8.0\CarApp.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Projects\CarApp\CarApp.Infrastructure\bin\Debug\net8.0\CarApp.Infrastructure.deps.json
+D:\Projects\CarApp\CarApp.Infrastructure\bin\Debug\net8.0\CarApp.Infrastructure.dll
+D:\Projects\CarApp\CarApp.Infrastructure\bin\Debug\net8.0\CarApp.Infrastructure.pdb
+D:\Projects\CarApp\CarApp.Infrastructure\bin\Debug\net8.0\CarApp.Application.dll
+D:\Projects\CarApp\CarApp.Infrastructure\bin\Debug\net8.0\CarApp.Domain.dll
+D:\Projects\CarApp\CarApp.Infrastructure\bin\Debug\net8.0\CarApp.Application.pdb
+D:\Projects\CarApp\CarApp.Infrastructure\bin\Debug\net8.0\CarApp.Domain.pdb
+D:\Projects\CarApp\CarApp.Infrastructure\obj\Debug\net8.0\CarApp.I.FFBDBE2C.Up2Date
+D:\Projects\CarApp\CarApp.Infrastructure\obj\Debug\net8.0\CarApp.Infrastructure.dll
+D:\Projects\CarApp\CarApp.Infrastructure\obj\Debug\net8.0\refint\CarApp.Infrastructure.dll
+D:\Projects\CarApp\CarApp.Infrastructure\obj\Debug\net8.0\CarApp.Infrastructure.pdb
+D:\Projects\CarApp\CarApp.Infrastructure\obj\Debug\net8.0\ref\CarApp.Infrastructure.dll
